@@ -1,6 +1,6 @@
 # Run Tracker REST API
 A simple **CRUD REST API** built with **Java** and **Spring Boot** for managing running activities.  
-This project was created as a personal backend learning project to practice building RESTful services and working with HTTP requests.
+This project was created as a personal backend learning project.
 
 ## 🚀 Features
 
